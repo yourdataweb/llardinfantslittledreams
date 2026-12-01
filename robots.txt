@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://llardinfantslittledreams.vilanovailageltru.info/sitemap.xml
