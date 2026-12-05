@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://llardinfantslittledreams.vilanovailageltru.info/sitemap.xml
+Sitemap: https://llar-d-infants-little-dreams.vilanovailageltru.info/sitemap.xml

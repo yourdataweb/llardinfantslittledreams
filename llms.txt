@@ -1,10 +1,10 @@
 # Llar d'Infants Little Dreams
 
-> Llar d'infants a Carrer Roger de Flor, 14, Vilanova i la Geltrú. Llar d'Infants Little Dreams, amb atenció directa i telèfon de contacte.
+> Llar d'infants a Carrer Roger de Flor, 14, , Vilanova i la Geltrú. Llar d'Infants Little Dreams, amb atenció directa i telèfon de contacte.
 
 Llar d'infants · Vilanova i la Geltrú.
 
-Llar d'Infants Little Dreams és llar d'infants a Carrer Roger de Flor, 14, a Vilanova i la Geltrú.
+Llar d'Infants Little Dreams és llar d'infants a Carrer Roger de Flor, 14, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://llardinfantslittledreams.vilanovailageltru.info/) — default
-- [Español](https://llardinfantslittledreams.vilanovailageltru.info/es/)
-- [English](https://llardinfantslittledreams.vilanovailageltru.info/en/)
+- [Català](https://llar-d-infants-little-dreams.vilanovailageltru.info/) — default
+- [Español](https://llar-d-infants-little-dreams.vilanovailageltru.info/es/)
+- [English](https://llar-d-infants-little-dreams.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://llardinfantslittledreams.vilanovailageltru.info
-- Sitemap: https://llardinfantslittledreams.vilanovailageltru.info/sitemap.xml
+- Home: https://llar-d-infants-little-dreams.vilanovailageltru.info
+- Sitemap: https://llar-d-infants-little-dreams.vilanovailageltru.info/sitemap.xml
